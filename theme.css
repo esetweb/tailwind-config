@@ -18,6 +18,7 @@
   --color-eset-turquoise: oklch(72.1% 0.123 201.605); /* #00bbc5 */
   --color-eset-turquoise-dark: oklch(50.3% 0.087 209.706); /* #00717f */
   --color-eset-turquoise-deep: oklch(37.8% 0.065 209.981); /* #004b55 */
+  --color-eset-turquoise-lighter: oklch(96.4% 0.022 200.257); /* #e3f8f9 */
 
   /* Neutrals */
   --color-eset-slate-black: oklch(20.2% 0.03 243.696); /* #0a1823 */
@@ -26,14 +27,31 @@
   --color-eset-slate-cool: oklch(84.6% 0.023 224.906); /* #bdd0d8 */
   --color-eset-slate: oklch(89.7% 0.005 145.532); /* #dbdedb */
   --color-eset-slate-faint: oklch(96.9% 0.002 145.562); /* #f4f5f4 */
+  --color-eset-black: oklch(22.4% 0.01 248.267); /* #181c20 */
+
+  /* Grays */
+  --color-eset-gray: oklch(89.8% 0 0); /* #dddddd */
+  --color-eset-gray-light: oklch(94.5% 0.007 260.732); /* #eaedf2 */
+  --color-eset-gray-dark: oklch(46.8% 0 0); /* #5a5a5a */
+  --color-eset-gray-charcoal: oklch(39.4% 0 0); /* #464646 */
 
   /* Greens */
   --color-eset-green: oklch(76.1% 0.174 129.577); /* #8dc63f */
   --color-eset-green-light: oklch(86.1% 0.139 126.408); /* #bae27a */
+  --color-eset-green-dark: oklch(54.8% 0.161 135.249); /* #428400 */
+  --color-eset-green-hover: oklch(45.5% 0.148 143.593); /* #026a0f */
+  --color-eset-green-disabled: oklch(63.4% 0.147 132.265); /* #679c33 */
+  --color-eset-green-success: oklch(96.6% 0.017 145.443); /* #edf7ed */
+
+  /* Yellows */
+  --color-eset-yellow: oklch(85.1% 0.167 85.405); /* #ffc425 */
+  --color-eset-yellow-light: oklch(91.7% 0.104 89.675); /* #ffe191 */
+  --color-eset-yellow-warning: oklch(72.6% 0.156 71.424); /* #e29300 */
 
   /* Oranges */
   --color-eset-orange: oklch(80.2% 0.155 69.174); /* #feaa3a */
   --color-eset-orange-light: oklch(87.9% 0.11 81.463); /* #fcd080 */
+  --color-eset-orange-coral: oklch(73.5% 0.168 40.247); /* #ff7f50 */
 
   /* Salmons */
   --color-eset-salmon: oklch(69.2% 0.197 33.086); /* #fe6142 */
@@ -43,6 +61,10 @@
   --color-eset-magenta: oklch(56.6% 0.222 10.976); /* #d80b55 */
   --color-eset-magenta-light: oklch(70.2% 0.173 348.447); /* #ea6cb1 */
 
+  /* Crimsons */
+  --color-eset-crimson: oklch(53.03% 0.2098 9.39); /* #c60651 */
+  --color-eset-crimson-hover: oklch(46.1% 0.183 9.214); /* #a40342 */
+
   /* Lavenders */
   --color-eset-lavender: oklch(73.2% 0.101 299.208); /* #b19adf */
   --color-eset-lavender-light: oklch(86% 0.052 298.892); /* #d5caef */
@@ -50,4 +72,5 @@
   /* Blues */
   --color-eset-blue: oklch(75.2% 0.143 225.169); /* #00c0f2 */
   --color-eset-blue-light: oklch(84.5% 0.068 231.125); /* #9fd5f1 */
+  --color-eset-blue-info: oklch(43.9% 0.129 251.435); /* #005396 */
 }
